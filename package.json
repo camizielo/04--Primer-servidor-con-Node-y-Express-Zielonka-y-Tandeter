@@ -1,0 +1,27 @@
+{
+  "name": "04--primer-servidor-con-node-y-express-zielonka-y-tandeter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "start": "node src/index.js",
+  "dev": "nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/camizielo/04--Primer-servidor-con-Node-y-Express-Zielonka-y-Tandeter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/camizielo/04--Primer-servidor-con-Node-y-Express-Zielonka-y-Tandeter/issues"
+  },
+  "homepage": "https://github.com/camizielo/04--Primer-servidor-con-Node-y-Express-Zielonka-y-Tandeter#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+    
+  }
+  
+}
