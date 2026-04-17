@@ -16,7 +16,10 @@ app.get("/fecha-completa", (req, res) => {
 })
 
 app.use((req, res) => {
-  res.status(404).send("404 - No existe ")
+  res.status(404).send(`
+    <h1>404 - Ruta no encontrada</h1>
+    <img src="https://http.cat/404" alt="404 cat">
+  `)
 })
 
 export default app
